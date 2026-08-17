@@ -1,0 +1,4 @@
+{
+  "name": "Netag Android app",
+  "install": "bash .cursor/setup.sh"
+}
